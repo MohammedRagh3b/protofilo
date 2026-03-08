@@ -1,0 +1,449 @@
+
+body{
+    background-color:#F5F5F5;
+    
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.bg-nav{
+    background-color: rgba(0,0,0,0.755);
+}
+/* 
+*.navbar a.nav-link{
+    color: inherit;
+} */
+a.nav-link{
+    color: inherit;
+    text-transform: uppercase;
+    line-height: 24px;
+    /* font-size: 24px; */
+    font-weight: 600;
+}
+
+.navbar .container .active{
+    color: white;
+}
+.navbar .container .active::before{
+    color: white;
+    
+   opacity: 1;
+    transform: translateX(0);
+
+}
+
+nav .container a.navbar-brand{
+    font-weight: 600;
+    line-height: 34px;
+    font-size: 28px;
+}
+
+
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar .nav-link:active {
+  color: white !important;
+}
+
+
+
+  nav .nav-link{
+    overflow: hidden;
+  }
+ nav .nav-link::before{
+     content: "";
+    width: 80%;
+    height: 2px;
+    left: 3px;
+    bottom: 4px;
+    background-color: white;
+    position: absolute;
+    transform: translateX(-100%);
+    opacity: 0;
+    transition: transform 1s ease, opacity 1s ease;
+    
+    
+     
+ }
+nav .nav-link:hover::before{
+
+   opacity: 1;
+    transform: translateX(0);
+}
+ 
+
+header .h-title{
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 70px;
+    color: white;
+}
+
+header .hello{
+    color: #0062D3;
+    /* margin-left: auto; */
+      font-size: 20px;
+    font-weight: 400;
+    line-height: 27px;
+}
+
+
+header .animation{
+    line-height: 60px;
+    font-size: 40px;
+    font-weight: 600;
+    color: #00D2FF;
+}
+
+
+header a button{
+    border:none;
+    border-radius:5px;
+    color:white;
+    background-color:rgb(86, 19, 86);
+    font-size:1.1em;
+    padding:10px 20px;
+    margin: 20px 0px;
+    transition :0.7s ease;
+}
+header a button:hover{
+    background-color:violet;
+    cursor:pointer;
+    transform:scale(1.1);
+}
+
+
+  header .animation::after{
+         content: "|";
+    
+    animation: typing 18s steps(1) infinite;
+    }
+
+
+
+@keyframes typing {
+  /* ===== Designer ===== */
+  0% {content:"|";}
+  2% {content:"D|";}
+  4% {content:"De|";}
+  6% {content:"Des|";}
+  8% {content:"Desi|";}
+  10% {content:"Desig|";}
+  12% {content:"Design|";}
+  14% {content:"Designe|";}
+  16% {content:"Designer|";}
+  18% {content:"Designer|";} /* وقفة */
+  20% {content:"Designe|";}
+  22% {content:"Design|";}
+  24% {content:"Desig|";}
+  26% {content:"Desi|";}
+  28% {content:"Des|";}
+  30% {content:"De|";}
+  32% {content:"D|";}
+  33.3% {content:"|";}
+
+  /* ===== Developer ===== */
+  34.6% {content:"D|";}
+  36% {content:"De|";}
+  37.4% {content:"Dev|";}
+  38.8% {content:"Deve|";}
+  40.2% {content:"Devel|";}
+  41.6% {content:"Develo|";}
+  43% {content:"Develop|";}
+  44.4% {content:"Develope|";}
+  45.8% {content:"Developer|";}
+  47.2% {content:"Developer|";} /* وقفة */
+  48.6% {content:"Develope|";}
+  50% {content:"Develop|";}
+  51.4% {content:"Develo|";}
+  52.8% {content:"Devel|";}
+  54.2% {content:"Deve|";}
+  55.6% {content:"Dev|";}
+  57% {content:"De|";}
+  58.4% {content:"D|";}
+  59.8% {content:"|";}
+  66.6% {content:"|";}
+
+  /* ===== Freelancer ===== */
+  67.9% {content:"F|";}
+  69.3% {content:"Fr|";}
+  70.7% {content:"Fre|";}
+  72.1% {content:"Free|";}
+  73.5% {content:"Freel|";}
+  74.9% {content:"Freela|";}
+  76.3% {content:"Freelan|";}
+  77.7% {content:"Freelanc|";}
+  79.1% {content:"Freelance|";}
+  80.5% {content:"Freelancer|";}
+  81.9% {content:"Freelancer|";} /* وقفة */
+  83.3% {content:"Freelance|";}
+  84.7% {content:"Freelanc|";}
+  86.1% {content:"Freelan|";}
+  87.5% {content:"Freela|";}
+  88.9% {content:"Freel|";}
+  90.3% {content:"Free|";}
+  91.7% {content:"Fre|";}
+  93.1% {content:"Fr|";}
+  94.5% {content:"F|";}
+  95.9% {content:"|";}
+  100% {content:"|";}
+}
+
+
+
+
+
+
+header{
+    background-image: linear-gradient(rgba(0,0,0,0.422) , rgba(0,0,0,0.422) ) , url(../Images/background.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    background-attachment: fixed;
+}
+
+#about .about h3::before{
+    content: "";
+    width: 15%;
+    height: 3px;
+    left: 0;
+    bottom: -8px;
+    background-color: #0078FF;
+    position: absolute;
+    
+}
+
+
+.border-8{
+    border-width: 8px !important;
+}
+#service .container .row .item:hover div span{
+    border-color:rgb(205, 225, 248)!important ;
+    background-color:#0078FF;
+    
+
+}
+
+#service .container .row .item:hover div span i{
+    color: white ;
+
+}
+#service .container .row .p-title::before{
+
+    content: "";
+    width: 12%;
+    height: 5px;
+    bottom: -8px;
+    left: 50%;
+    background-color:rgb(0, 120, 255);
+    position: absolute;
+    transform: translate(-50% , -50%);
+
+}
+
+#counter span{
+ border-color:rgb(205, 214, 248)!important ;
+}
+
+#counter{
+    background-image: linear-gradient(rgb(0, 120, 255,0.7 ), rgb(0, 120, 255,0.7) ) , url(../Images/counters-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    /* height: 100vh; */
+    background-attachment: fixed;
+}
+
+.progress {
+  height: 13px;  
+}
+
+#protofilo .item::before{
+    
+    content: "";
+    width: 4%;
+    height: 5px;
+    bottom: -0px;
+    left: 50%;
+    background-color:rgb(0, 120, 255);
+    position: absolute;
+    transform: translate(-50% , -50%);
+
+}
+
+#protofilo .card-img-top {
+  transition: transform 0.5s ;
+
+  
+}
+
+#protofilo .card-img-top:hover {
+  transform: scale(1.2); /* تكبير 10% */
+}
+
+#protofilo .card {
+  overflow: hidden;
+  
+}
+
+#carousel{
+    background-image: linear-gradient(rgb(0, 120, 255,0.7 ), rgb(0, 120, 255,0.7) ) , url(../Images/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    /* height: 100vh; */
+    background-attachment: fixed;
+}
+
+
+.carousel-indicators [data-bs-target] {
+
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    /* text-indent: 0; */
+}   
+
+
+
+#blog .item::before{
+    
+    content: "";
+    width: 4%;
+    height: 5px;
+    bottom: 0px;
+    left: 50%;
+    background-color:rgb(0, 120, 255);
+    position: absolute;
+    transform: translate(-50% , -50%);
+
+}
+
+#blog .card-img-top:hover{
+    cursor: pointer;
+}
+
+#blog .card-body .card-title a{
+    transition: color 0.7s;
+}
+
+#blog .card-body .card-title a:hover{
+    color: #0078FF !important;
+}
+
+#blog .card-footer a{
+     transition: color 0.7s;
+}
+
+
+#blog .card-footer a:hover{
+    color: #0078FF !important;
+}
+#blog .card-body .item{
+    top: -4px;
+    width: 75px;
+    height: 28px;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    color: aliceblue;
+    text-transform: uppercase;
+    font-size: 11px;
+    line-height: 13px;
+    font-weight: 500;
+}
+
+
+#contact{
+
+      background-image: linear-gradient(rgb(0, 120, 255,0.7 ), rgb(0, 120, 255,0.7) ) , url(../Images/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    /* height: 100vh; */
+    background-attachment: fixed;
+}
+
+#contact .item a{
+    color: black ;
+}
+
+#contact .item:hover{
+    border-width: fit-content;
+     border-color:rgb(205, 225, 248)!important ;
+    background-color:#0078FF;
+    cursor: pointer;
+    a{
+
+    color: white !important;
+
+
+    }
+}
+
+#contact .item{
+    transition: 0.66s;
+}
+
+#contact h4::before{
+    
+    content: "";
+    width: 17%;
+    height: 4px;
+    bottom: 50%;
+    /* top: 0; */
+    left: 2%;
+    background-color:rgb(0, 120, 255);
+    position: absolute;
+    /* transform: translate(-50% , -50%); */
+
+}
+
+button.bg-primary:hover {
+  background-color: #0056b3; 
+  transform: scale(1.03); 
+  transition: all 0.3s ease; 
+}
+
+button.bg-primary {
+  transition: all 0.3s ease; 
+}
+
+footer{
+    background-color: #0062D3;
+}
+
+/* يخلي القائمة الفرعية تظهر على اليمين */
+/* .dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -1px;
+  display: none;
+} */
+
+/* تظهر عند الهوفر */
+ /* .dropdown-submenu:hover .dropdown-menu {
+  display: block;
+} */
+
+
+
+/* القائمة الفرعية تكون مخفية افتراضيًا */
+.dropdown-submenu .dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%; /* علشان تظهر على يمين القائمة الأساسية */
+  margin-top: 0;
+}
+
+/* لما نهوفر على العنصر الأب أو القائمة الداخلية، تظهر القائمة الفرعية */
+.dropdown-submenu:hover > .dropdown-menu {
+  display: block;
+}
+
+/* نخلي القائمة الأساسية تفضل مفتوحة طول ما انت على أي جزء منها */
+.dropdown:hover > .dropdown-menu {
+  display: block;
+}
